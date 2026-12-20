@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="408" viewBox="0 0 1200 408" role="img" aria-label="Arquitectura de easyCare: easycare-mobile con SQLite local, easycare-backend con Spring Boot y PostgreSQL, y servicios de IA y nube Groq, Cloudinary y Firebase">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFF"/>
+      <stop offset="100%" stop-color="#FDFBFF"/>
+    </linearGradient>
+    <linearGradient id="conn1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3968D0"/>
+      <stop offset="100%" stop-color="#C077E0"/>
+    </linearGradient>
+    <linearGradient id="conn2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C077E0"/>
+      <stop offset="100%" stop-color="#F7DD90"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="406.5" rx="26" fill="url(#archBg)" stroke="#D8E2F4" stroke-width="1.5"/>
+
+  <!-- Header bar inside diagram -->
+  <text x="34" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#3C60AF">ARQUITECTURA OFFLINE-FIRST · SINCRONIZACIÓN E IA EN TIEMPO REAL</text>
+  <line x1="34" y1="56" x2="1166" y2="56" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- TIER 01: Mobile + SQLite -->
+  <g>
+    <rect x="34" y="78" width="322" height="236" rx="22" fill="#FFFFFF" stroke="#B8C6E5" stroke-width="1.6"/>
+    <rect x="54" y="96" width="110" height="24" rx="12" fill="#E9F1FD"/>
+    <text x="109" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#3C60AF">01 · MÓVIL</text>
+
+    <text x="54" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#313131">easycare-mobile</text>
+    <text x="54" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#52525B">React Native · Expo · NativeWind · TS</text>
+
+    <!-- Local SQLite sub-box -->
+    <rect x="54" y="192" width="282" height="58" rx="14" fill="#F3F7FF" stroke="#C8D6EE" stroke-width="1.2"/>
+    <text x="70" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#3C60AF">WatermelonDB · SQLite local</text>
+    <text x="70" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Lectura/escritura sin red · SecureStore</text>
+
+    <text x="54" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">• 3 roles adaptativos + PDF offline</text>
+    <text x="54" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">• Reintentos automáticos con backoff</text>
+  </g>
+
+  <!-- CONNECTOR 1 <-> 2 -->
+  <g>
+    <line x1="364" y1="196" x2="432" y2="196" stroke="url(#conn1)" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <polygon points="362,196 372,190 372,202" fill="#3968D0"/>
+    <polygon points="434,196 424,190 424,202" fill="#C077E0"/>
+    <rect x="364" y="134" width="68" height="44" rx="10" fill="#F4F4FF" stroke="#D5D9EE" stroke-width="1"/>
+    <text x="398" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#112244">REST</text>
+    <text x="398" y="167" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64288F">+ SSE</text>
+    <text x="398" y="222" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">JWT</text>
+    <text x="398" y="236" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">pull/push</text>
+  </g>
+
+  <!-- TIER 02: Backend + PostgreSQL -->
+  <g>
+    <rect x="440" y="78" width="322" height="236" rx="22" fill="#FFFFFF" stroke="#D9B8E5" stroke-width="1.6"/>
+    <rect x="460" y="96" width="124" height="24" rx="12" fill="#F5EDFF"/>
+    <text x="522" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#64288F">02 · BACKEND</text>
+
+    <text x="460" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#313131">easycare-backend</text>
+    <text x="460" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#52525B">Java 21 · Spring Boot 4 · Security · Docker</text>
+
+    <!-- PostgreSQL sub-box -->
+    <rect x="460" y="192" width="282" height="58" rx="14" fill="#FAF5FF" stroke="#E2C9EE" stroke-width="1.2"/>
+    <text x="476" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#64288F">PostgreSQL 17 · Sync Engine</text>
+    <text x="476" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Transaccional · Conflictos 409 · RBAC</text>
+
+    <text x="460" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">• Aislamiento estricto por círculo</text>
+    <text x="460" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">• Google OAuth + Refresh Token</text>
+  </g>
+
+  <!-- CONNECTOR 2 -> 3 -->
+  <g>
+    <line x1="770" y1="196" x2="836" y2="196" stroke="url(#conn2)" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <polygon points="838,196 828,190 828,202" fill="#C89214"/>
+    <text x="803" y="182" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">Pipelines</text>
+    <text x="803" y="216" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">TLS</text>
+  </g>
+
+  <!-- TIER 03: AI & Cloud Services -->
+  <g>
+    <rect x="844" y="78" width="322" height="236" rx="22" fill="#FFFFFF" stroke="#E2D095" stroke-width="1.6"/>
+    <rect x="864" y="96" width="132" height="24" rx="12" fill="#FFF2CD"/>
+    <text x="930" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#784E06">03 · IA Y NUBE</text>
+
+    <!-- 3 stacked service cards -->
+    <rect x="864" y="132" width="282" height="50" rx="13" fill="#FFFDF5" stroke="#EFE0AC" stroke-width="1.1"/>
+    <text x="880" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#784E06">Groq AI</text>
+    <text x="945" y="153" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#64748B">Whisper · LLM · Vision</text>
+    <text x="880" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52525B">Relevos por voz y escáner de recetas</text>
+
+    <rect x="864" y="191" width="282" height="50" rx="13" fill="#F5F9FF" stroke="#CBD8EE" stroke-width="1.1"/>
+    <text x="880" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#3C60AF">Cloudinary</text>
+    <text x="968" y="212" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#64748B">type=authenticated</text>
+    <text x="880" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52525B">Adjuntos y fotos con URLs firmadas</text>
+
+    <rect x="864" y="250" width="282" height="50" rx="13" fill="#FAF5FF" stroke="#E2C9EE" stroke-width="1.1"/>
+    <text x="880" y="271" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#64288F">Firebase Cloud Messaging</text>
+    <text x="880" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52525B">Alertas de medicación, citas y avisos</text>
+  </g>
+
+  <!-- Bottom 3 technical promises bar -->
+  <rect x="34" y="334" width="1132" height="50" rx="15" fill="#F3F6FC" stroke="#DCE4F2" stroke-width="1"/>
+  <circle cx="58" cy="359" r="4.5" fill="#3968D0"/>
+  <text x="72" y="364" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#313131">
+    <tspan font-weight="600">Sin pérdida de datos</tspan><tspan dx="8" font-size="12.5" fill="#64748B">· Local-first + sync auto</tspan>
+  </text>
+
+  <line x1="412" y1="346" x2="412" y2="372" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="436" cy="359" r="4.5" fill="#C077E0"/>
+  <text x="450" y="364" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#313131">
+    <tspan font-weight="600">Privacidad por círculo</tspan><tspan dx="8" font-size="12.5" fill="#64748B">· RBAC + URLs firmadas</tspan>
+  </text>
+
+  <line x1="790" y1="346" x2="790" y2="372" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="814" cy="359" r="4.5" fill="#F7DD90"/>
+  <text x="828" y="364" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#313131">
+    <tspan font-weight="600">Sin duplicados</tspan><tspan dx="8" font-size="12.5" fill="#64748B">· Resolución de conflictos 409</tspan>
+  </text>
+</svg>

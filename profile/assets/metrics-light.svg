@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img" aria-label="Métricas del proyecto easyCare: 3 meses, 5+2 estudiantes UPV, 3 modos de rol, funcionamiento sin red">
+  <defs>
+    <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3F7FF"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF5FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="124.5" rx="22" fill="url(#mbg)" stroke="#CBD8EE" stroke-width="1.5"/>
+
+  
+  
+  <text x="34" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="600" fill="#3C60AF">3 meses</text>
+  <text x="34" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569">De una necesidad real a una</text>
+  <text x="34" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569">app completa y funcional</text>
+  <line x1="300" y1="26" x2="300" y2="100" stroke="#DCE4F0" stroke-width="1.2"/>
+  <text x="334" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="600" fill="#64288F">5 + 2</text>
+  <text x="334" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569">Ingeniería Informática y</text>
+  <text x="334" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569">Bellas Artes (UPV)</text>
+  <line x1="600" y1="26" x2="600" y2="100" stroke="#DCE4F0" stroke-width="1.2"/>
+  <text x="634" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="600" fill="#3C60AF">3 modos</text>
+  <text x="634" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569">Coordinador, Cuidador/a y</text>
+  <text x="634" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569">Modo Adulto Mayor</text>
+  <line x1="900" y1="26" x2="900" y2="100" stroke="#DCE4F0" stroke-width="1.2"/>
+  <text x="934" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="600" fill="#3C60AF">Sin red</text>
+  <text x="934" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569">Offline-First sobre SQLite</text>
+  <text x="934" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#475569">con sincronización auto</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="456" viewBox="0 0 1200 456" role="img" aria-label="easyCare — Coordinación del cuidado de mayores a domicilio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0B152B"/>
+        <stop offset="52%" stop-color="#0E1B38"/>
+        <stop offset="100%" stop-color="#171433"/>
+      </linearGradient>
+    <radialGradient id="glowBlue" cx="15%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#3968D0" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3968D0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="88%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#C077E0" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C077E0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="62%" cy="98%" r="48%">
+      <stop offset="0%" stop-color="#F7DD90" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F7DD90" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frameClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="454.5" rx="28"/>
+    </clipPath>
+    <filter id="iconShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="456" fill="url(#bg)"/>
+    <rect width="1200" height="456" fill="url(#glowBlue)"/>
+    <rect width="1200" height="456" fill="url(#glowPurple)"/>
+    <rect width="1200" height="456" fill="url(#glowGold)"/>
+
+    <!-- Concentric UPV project fair brand rings -->
+    <circle cx="1070" cy="95" r="175" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.14"/>
+    <circle cx="1070" cy="95" r="285" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.09"/>
+    <circle cx="1070" cy="95" r="395" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.05"/>
+    <circle cx="110" cy="430" r="180" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.07"/>
+
+    <!-- Top bar: Brand icon + easyCare wordmark -->
+    <g filter="url(#iconShadow)">
+      <rect x="56" y="42" width="66" height="66" rx="18" fill="#5F288F" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+    </g>
+    
+  <g transform="translate(66, 52) scale(0.43423)">
+    <path d="M101.929 54.5515C101.929 72.7545 92.6202 88.7344 78.6009 97.7749L68.4759 78.4731C75.8184 73.1786 80.6109 64.4337 80.6109 54.5515C80.6109 38.3916 67.8101 25.2967 52.0133 25.2967C48.3515 25.2967 44.8467 26.0035 41.6245 27.2886C38.0757 28.7022 34.8158 30.7776 32.6615 34.0609C31.9957 35.0761 31.556 36.297 31.1791 37.4407C30.8714 38.3595 30.595 39.2848 30.3123 40.21C29.7596 42.0284 29.2697 43.2621 28.4846 45.4146C27.7937 47.3165 26.8515 48.6465 26.0664 48.5694C24.3768 48.4024 23.8492 41.887 23.8492 41.887C23.8492 41.887 13.8435 55.2518 11.6326 52.6817C10.2696 50.9404 15.6775 42.2212 15.8283 41.9834C15.6461 42.1698 7.36145 50.7412 5.53995 49.7324C3.69333 48.7172 10.7092 38.8607 10.7092 38.8607C10.7092 38.8607 3.20341 45.1576 1.59546 43.6283C-0.0124806 42.0991 9.52213 31.9663 9.52213 31.9663C9.52213 31.9663 1.06158 38.533 0.100578 36.9909C-0.766205 35.6095 4.50358 29.7367 5.20706 28.8757C8.51716 24.7956 13.2405 19.2762 21.6759 13.5511C24.27 11.7906 27.555 9.85656 31.5937 7.80687L31.6502 7.90967C37.8684 5.06323 44.7587 3.47616 52.0133 3.47616C79.5871 3.47616 101.935 26.3376 101.935 54.545L101.929 54.5515Z" fill="#3968D0"/>
+    <path d="M1.85945 54.8726C1.85945 36.6696 11.1679 20.6896 25.1872 11.6491L35.3122 30.951C27.9697 36.2455 23.1773 44.9904 23.1773 54.8726C23.1773 71.0324 35.978 84.1274 51.7748 84.1274C55.4367 84.1274 58.9415 83.4206 62.1636 82.1355C65.7124 80.7219 68.9723 78.6465 71.1267 75.3631C71.7925 74.3479 72.2321 73.1271 72.609 71.9834C72.9168 71.0646 73.1931 70.1393 73.4758 69.2141C74.0285 67.3957 74.5184 66.162 75.3036 64.0095C75.9945 62.1076 76.9366 60.7776 77.7218 60.8547C79.4114 61.0217 79.939 67.537 79.939 67.537C79.939 67.537 89.9447 54.1723 92.1556 56.7424C93.5186 58.4837 88.1106 67.2029 87.9598 67.4407C88.142 67.2543 96.4267 58.6829 98.2482 59.6917C100.095 60.7069 93.0789 70.5634 93.0789 70.5634C93.0789 70.5634 100.585 64.2665 102.193 65.7958C103.801 67.325 94.266 77.4578 94.266 77.4578C94.266 77.4578 102.727 70.8911 103.688 72.4332C104.554 73.8146 99.2845 79.6874 98.5811 80.5484C95.271 84.6285 90.5476 90.1479 82.1122 95.8729C79.5181 97.6335 76.2332 99.5675 72.1945 101.617L72.1379 101.514C65.9197 104.361 59.0294 105.948 51.7748 105.948C24.2011 105.948 1.85317 83.0865 1.85317 54.8791L1.85945 54.8726Z" fill="#C077E0"/>
+    <path d="M41.6933 27.3913C38.1131 28.8113 34.8282 30.8867 32.6549 34.1957C31.9891 35.2109 31.5495 36.4253 31.1726 37.5755C30.8711 38.4943 30.5947 39.4196 30.3121 40.3448C29.7594 42.1632 29.2694 43.3969 28.4843 45.5494C27.7934 47.4513 26.8512 48.7813 26.0661 48.7042C24.3765 48.5372 23.8489 42.0218 23.8489 42.0218C23.8489 42.0218 13.8432 55.3866 11.6323 52.8165C10.2505 51.0495 15.8343 42.1118 15.8343 42.1118C15.8343 42.1118 7.38633 50.8889 5.54598 49.8672C3.69936 48.852 10.7153 38.9955 10.7153 38.9955C10.7153 38.9955 3.20944 45.2924 1.6015 43.7631C-0.00644893 42.2339 9.52816 32.1011 9.52816 32.1011C9.52816 32.1011 1.07389 38.6678 0.10661 37.1257C-0.760173 35.7378 4.51589 29.8715 5.21309 29.0105C8.52319 24.9303 13.2528 19.4109 21.6882 13.6795C24.276 11.919 27.5673 9.98493 31.606 7.93523" fill="#3968D0"/>
+  </g>
+
+    <text x="138" y="88" font-size="38" fill="#FFFFFF">
+      <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="400">easy</tspan><tspan font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" letter-spacing="-1">Care</tspan>
+    </text>
+
+    <!-- Top-right editorial pill badge -->
+    <rect x="804" y="54" width="340" height="40" rx="20" fill="rgba(255,255,255,0.09)" stroke="rgba(247,221,144,0.35)" stroke-width="1"/>
+    <circle cx="830" cy="74" r="4.5" fill="#F7DD90"/>
+    <text x="846" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.3" fill="#F7DD90">Proyecto UPV · Código abierto (MIT)</text>
+
+    <!-- Main Editorial Headline -->
+    <text x="56" y="184" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="500" letter-spacing="-0.8" fill="#FFFFFF">
+      El cuidado en casa,
+    </text>
+    <text x="56" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="500" letter-spacing="-0.8">
+      <tspan font-style="italic" fill="#F7DD90">coordinado con calma</tspan><tspan dx="12" fill="#FFFFFF">— sin conexión.</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="56" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#CBD5E1">
+      Plataforma móvil offline-first que conecta a coordinadores familiares, cuidadores y adultos mayores
+    </text>
+    <text x="56" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#CBD5E1">
+      en un círculo de cuidado compartido, seguro, trazable y asistido por inteligencia artificial.
+    </text>
+
+    <!-- Bottom feature pills -->
+    
+    <g>
+      <rect x="56" y="366" width="174" height="42" rx="21" fill="rgba(57,104,208,0.22)" stroke="#5A85E6" stroke-width="1.4"/>
+      <text x="143" y="392" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#BFDBFE">Medicación eMAR</text>
+    </g>
+    <g>
+      <rect x="242" y="366" width="196" height="42" rx="21" fill="rgba(192,119,224,0.22)" stroke="#C077E0" stroke-width="1.4"/>
+      <text x="340" y="392" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#F3D4FF">Relevos por voz IA</text>
+    </g>
+    <g>
+      <rect x="450" y="366" width="196" height="42" rx="21" fill="rgba(247,221,144,0.16)" stroke="#F7DD90" stroke-width="1.4"/>
+      <text x="548" y="392" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#F7DD90">Modo Adulto Mayor</text>
+    </g>
+    <g>
+      <rect x="658" y="366" width="196" height="42" rx="21" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.26)" stroke-width="1.4"/>
+      <text x="756" y="392" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E2E8F0">Offline-First · SQLite</text>
+    </g>
+
+    <!-- Signature 3-dot palette mark (Coordinator · Caregiver · Shared Yellow) aligned to right margin 1144 -->
+    <g>
+      <circle cx="998" cy="387" r="7" fill="#3968D0"/>
+      <circle cx="1019" cy="387" r="7" fill="#C077E0"/>
+      <circle cx="1040" cy="387" r="7" fill="#F7DD90"/>
+      <text x="1144" y="392" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="rgba(255,255,255,0.62)">ES · CA · EN</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="454.5" rx="28" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+</svg>
