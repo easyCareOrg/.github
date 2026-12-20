@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="524" viewBox="0 0 1200 524" role="img" aria-label="Funcionalidades destacadas de easyCare: medicación eMAR, escáner de recetas IA, relevos por voz IA, offline-first y emergencia, bitácora clínica con PDF, y turnos con QR e i18n">
+  <rect x="0.75" y="0.75" width="1198.5" height="522.5" rx="26" fill="#0C1730" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <text x="34" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#93C5FD">FUNCIONALIDADES CLAVE · CUIDADO DIARIO ASISTIDO POR IA</text>
+  <line x1="34" y1="56" x2="1166" y2="56" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+
+  
+  <g>
+    <rect x="34" y="74" width="556" height="128" rx="20" fill="rgba(57,104,208,0.10)" stroke="rgba(90,133,230,0.34)" stroke-width="1.4"/>
+    <rect x="54" y="94" width="42" height="42" rx="13" fill="rgba(57,104,208,0.26)"/>
+    <g transform="translate(63, 103)" fill="none" stroke="#93C5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10.5 20.5 20.5 10.5a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/>
+    <path d="m8.5 8.5 7 7"/>
+  </g>
+
+    <rect x="512" y="96" width="58" height="24" rx="12" fill="rgba(57,104,208,0.22)"/>
+    <text x="541" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#BFDBFE">eMAR</text>
+
+    <text x="110" y="116" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600" fill="#FFFFFF">Medicación diaria (eMAR)</text>
+    <text x="110" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Control de pautas con dosis, frecuencia e indicaciones claras.</text>
+    <text x="110" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Registro inmutable de tomas y contadores diarios en tiempo real.</text>
+  </g>
+  <g>
+    <rect x="610" y="74" width="556" height="128" rx="20" fill="rgba(57,104,208,0.10)" stroke="rgba(90,133,230,0.34)" stroke-width="1.4"/>
+    <rect x="630" y="94" width="42" height="42" rx="13" fill="rgba(57,104,208,0.26)"/>
+    <g transform="translate(639, 103)" fill="none" stroke="#93C5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 7V5a2 2 0 0 1 2-2h2"/>
+    <path d="M17 3h2a2 2 0 0 1 2 2v2"/>
+    <path d="M21 17v2a2 2 0 0 1-2 2h-2"/>
+    <path d="M7 21H5a2 2 0 0 1-2-2v-2"/>
+    <line x1="7" y1="12" x2="17" y2="12"/>
+    <line x1="9" y1="8.5" x2="15" y2="8.5"/>
+    <line x1="9" y1="15.5" x2="13.5" y2="15.5"/>
+  </g>
+
+    <rect x="1016" y="96" width="130" height="24" rx="12" fill="rgba(57,104,208,0.22)"/>
+    <text x="1081" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#BFDBFE">GROQ VISION · SSE</text>
+
+    <text x="686" y="116" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600" fill="#FFFFFF">Escáner de recetas con IA</text>
+    <text x="686" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Fotografía recetas médicas en papel para extraer medicamento,</text>
+    <text x="686" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">dosis y horarios en borrador revisable con progreso en directo.</text>
+  </g>
+  <g>
+    <rect x="34" y="220" width="556" height="128" rx="20" fill="rgba(192,119,224,0.10)" stroke="rgba(192,119,224,0.34)" stroke-width="1.4"/>
+    <rect x="54" y="240" width="42" height="42" rx="13" fill="rgba(192,119,224,0.24)"/>
+    <g transform="translate(63, 249)" fill="none" stroke="#E9B8FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="9" y="2.5" width="6" height="11" rx="3"/>
+    <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+    <line x1="12" y1="19" x2="12" y2="22"/>
+    <line x1="9" y1="22" x2="15" y2="22"/>
+  </g>
+
+    <rect x="458" y="242" width="112" height="24" rx="12" fill="rgba(192,119,224,0.22)"/>
+    <text x="514" y="258" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F3D4FF">WHISPER + LLM</text>
+
+    <text x="110" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600" fill="#FFFFFF">Relevos de turno por voz con IA</text>
+    <text x="110" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Graba una nota natural al cerrar turno; la IA genera resumen</text>
+    <text x="110" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">estructurado y borradores de constantes, incidencias y tareas.</text>
+  </g>
+  <g>
+    <rect x="610" y="220" width="556" height="128" rx="20" fill="rgba(247,221,144,0.07)" stroke="rgba(247,221,144,0.32)" stroke-width="1.4"/>
+    <rect x="630" y="240" width="42" height="42" rx="13" fill="rgba(247,221,144,0.18)"/>
+    <g transform="translate(639, 249)" fill="none" stroke="#F7DD90" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2.5 4.5 5.5v6c0 5 3.2 8.7 7.5 10 4.3-1.3 7.5-5 7.5-10v-6L12 2.5Z"/>
+    <path d="M9 12h2l1.2-2.5L13.8 14l1.2-2h1.5"/>
+  </g>
+
+    <rect x="1050" y="242" width="96" height="24" rx="12" fill="rgba(247,221,144,0.18)"/>
+    <text x="1098" y="258" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F7DD90">SQLITE · 112</text>
+
+    <text x="686" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600" fill="#FFFFFF">Offline-First y ficha de emergencia</text>
+    <text x="686" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Lectura y escritura local en SQLite con sync incremental (409)</text>
+    <text x="686" y="317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">y ficha médica crítica siempre disponible sin cobertura.</text>
+  </g>
+  <g>
+    <rect x="34" y="366" width="556" height="128" rx="20" fill="rgba(192,119,224,0.10)" stroke="rgba(192,119,224,0.34)" stroke-width="1.4"/>
+    <rect x="54" y="386" width="42" height="42" rx="13" fill="rgba(192,119,224,0.24)"/>
+    <g transform="translate(63, 395)" fill="none" stroke="#E9B8FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.5 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7.5L14.5 2.5Z"/>
+    <polyline points="14 2.5 14 8 19.5 8"/>
+    <line x1="8.5" y1="13" x2="15.5" y2="13"/>
+    <line x1="8.5" y1="16.5" x2="13.5" y2="16.5"/>
+  </g>
+
+    <rect x="444" y="388" width="126" height="24" rx="12" fill="rgba(192,119,224,0.22)"/>
+    <text x="507" y="404" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F3D4FF">CLOUDINARY · PDF</text>
+
+    <text x="110" y="408" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600" fill="#FFFFFF">Bitácora clínica y PDF médico</text>
+    <text x="110" y="442" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Constantes vitales, incidencias con adjuntos firmados, chat</text>
+    <text x="110" y="463" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">familiar sin conexión e informes semanales listos para geriatría.</text>
+  </g>
+  <g>
+    <rect x="610" y="366" width="556" height="128" rx="20" fill="rgba(57,104,208,0.10)" stroke="rgba(90,133,230,0.34)" stroke-width="1.4"/>
+    <rect x="630" y="386" width="42" height="42" rx="13" fill="rgba(57,104,208,0.26)"/>
+    <g transform="translate(639, 395)" fill="none" stroke="#93C5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/>
+    <line x1="16" y1="2.5" x2="16" y2="6.5"/>
+    <line x1="8" y1="2.5" x2="8" y2="6.5"/>
+    <line x1="3" y1="10" x2="21" y2="10"/>
+    <path d="M8.5 15h3"/>
+    <path d="M14.5 15h1.5"/>
+  </g>
+
+    <rect x="1022" y="388" width="124" height="24" rx="12" fill="rgba(57,104,208,0.22)"/>
+    <text x="1084" y="404" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#BFDBFE">QR · ES / CA / EN</text>
+
+    <text x="686" y="408" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600" fill="#FFFFFF">Turnos, QR y multi-idioma</text>
+    <text x="686" y="442" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Fichaje de entrada/salida, visitas médicas sin solapes, alta</text>
+    <text x="686" y="463" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">al círculo por QR e interfaz en español, valenciano e inglés.</text>
+  </g>
+</svg>

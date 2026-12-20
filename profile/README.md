@@ -6,26 +6,12 @@
   </picture>
 </div>
 
-<p align="center">
-  <a href="https://github.com/easyCareOrg/easycare-mobile">
-    <img src="https://img.shields.io/badge/easycare--mobile-React%20Native%20%C2%B7%20Expo-3968D0?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="easycare-mobile" />
-  </a>
-  <a href="https://github.com/easyCareOrg/easycare-backend">
-    <img src="https://img.shields.io/badge/easycare--backend-Spring%20Boot%204%20%C2%B7%20Java%2021-64288F?style=for-the-badge&logo=springboot&logoColor=FFFFFF" alt="easycare-backend" />
-  </a>
-  <a href="https://github.com/easyCareOrg/easycare-web">
-    <img src="https://img.shields.io/badge/easycare--web-Next.js%20%C2%B7%20Design%20System-0C1730?style=for-the-badge&logo=nextdotjs&logoColor=F7DD90" alt="easycare-web" />
-  </a>
-  <a href="#licencia">
-    <img src="https://img.shields.io/badge/Licencia-MIT-F7DD90?style=for-the-badge&labelColor=112244" alt="Licencia MIT" />
-  </a>
-</p>
 
 <!-- Cuando despleguemos la landing pública, descomenta este bloque:
 <p align="center">
-  <a href="https://TU-DOMINIO.vercel.app"><strong>🌐 Web oficial del proyecto</strong></a>
+  <a href="https://TU-DOMINIO.vercel.app"><strong>Web oficial del proyecto</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://TU-DOMINIO.vercel.app/design-system"><strong>🎨 Explorador vivo del Design System</strong></a>
+  <a href="https://TU-DOMINIO.vercel.app/design-system"><strong>Explorador vivo del Design System</strong></a>
 </p>
 -->
 
@@ -75,38 +61,13 @@ Una misma aplicación que transforma su color, su navegación y sus permisos seg
 
 ## Funcionalidades destacadas
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>💊 Medicación diaria (eMAR)</strong><br />
-      Control de pautas con dosis, frecuencia e indicaciones claras. Registro inmutable de tomas (administrada, omitida o rechazada) con contadores en tiempo real y detección de conflictos.
-    </td>
-    <td width="50%" valign="top">
-      <strong>📷 Escáner de recetas con IA</strong><br />
-      Fotografía recetas médicas en papel y deja que <strong>Groq Vision</strong> extraiga medicamento, dosis y horarios en borrador revisable con progreso en directo vía <code>SSE</code>.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🎙️ Relevos de turno por voz con IA</strong><br />
-      Graba una nota natural al terminar el turno; <strong>Groq Whisper + LLM</strong> genera en segundos el resumen estructurado y borradores confirmables de constantes, incidencias y tareas.
-    </td>
-    <td width="50%" valign="top">
-      <strong>📶 Offline-First y ficha de emergencia</strong><br />
-      Lectura y escritura local en <code>SQLite</code> (WatermelonDB) con sincronización incremental, <em>backoff</em> exponencial, resolución de conflictos (<code>409</code>) y tarjeta crítica de emergencia siempre accesible sin red.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📋 Bitácora clínica, chat y PDF médico</strong><br />
-      Constantes vitales estándar y personalizadas, incidencias con adjuntos firmados en Cloudinary, rutinas, despensa, chat familiar offline e informes semanales en PDF listos para geriatría.
-    </td>
-    <td width="50%" valign="top">
-      <strong>🗓️ Turnos, QR y multi-idioma</strong><br />
-      Fichaje de entrada/salida con resumen de horas, calendario de visitas médicas con detección de solapes, invitaciones por código QR e interfaz completa en <strong>español</strong>, <strong>valenciano/catalán</strong> e <strong>inglés</strong>.
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/easyCareOrg/.github/main/profile/assets/features-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/easyCareOrg/.github/main/profile/assets/features-light.svg" />
+    <img alt="Funcionalidades destacadas de easyCare: medicación eMAR, escáner de recetas con IA, relevos por voz con IA, offline-first y ficha de emergencia, bitácora clínica con PDF médico y turnos con QR e idiomas" src="https://raw.githubusercontent.com/easyCareOrg/.github/main/profile/assets/features-light.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
