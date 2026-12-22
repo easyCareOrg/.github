@@ -7,13 +7,13 @@
 </div>
 
 
-<!-- Cuando despleguemos la landing pública, descomenta este bloque:
 <p align="center">
-  <a href="https://TU-DOMINIO.vercel.app"><strong>Web oficial del proyecto</strong></a>
+  <a href="https://easycare-web.vercel.app/"><strong>Web oficial del proyecto</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://TU-DOMINIO.vercel.app/design-system"><strong>Explorador vivo del Design System</strong></a>
+  <a href="https://easycare-web.vercel.app/design-system"><strong>Explorador vivo del Design System</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://youtu.be/BFPipB4TUiY"><strong>Vídeo demo en YouTube</strong></a>
 </p>
--->
 
 <div align="center">
   <picture>
@@ -32,6 +32,17 @@
 Cuando varios hermanos y cuidadores atienden a una persona mayor en casa, la información vital acaba repartida entre grupos de WhatsApp interminables, audios de cinco minutos sin escuchar, post-its en la nevera y recetas borrosas en papel —a menudo justo en pisos interiores o consultas médicas sin cobertura.
 
 **easyCare** sustituye esa fragmentación por un **círculo de cuidado compartido, trazable y offline-first**, con interfaces adaptadas a cada perfil e inteligencia artificial en segundo plano para reducir la carga operativa de cada cambio de turno.
+
+---
+
+## Vídeo demo en YouTube
+
+<div align="center">
+  <a href="https://youtu.be/BFPipB4TUiY" title="Ver vídeo demo de easyCare en YouTube">
+    <img src="https://img.youtube.com/vi/BFPipB4TUiY/maxresdefault.jpg" alt="Vídeo demo de easyCare en YouTube" width="820" />
+  </a>
+  <p><sub>Haz clic en la miniatura para ver el <strong><a href="https://youtu.be/BFPipB4TUiY">vídeo demo en YouTube</a></strong> (formato 16:9).</sub></p>
+</div>
 
 ---
 
@@ -55,7 +66,7 @@ Una misma aplicación que transforma su color, su navegación y sus permisos seg
 | :--- | :--- | :--- | :--- |
 | [**`easycare-mobile`**](https://github.com/easyCareOrg/easycare-mobile) | Aplicación móvil multiplataforma **offline-first** para Coordinador, Cuidador/a y Adulto Mayor (`ES · CA · EN`). | `React Native` · `Expo` · `TypeScript` · `NativeWind` · `WatermelonDB (SQLite)` | +30 bloques de pruebas automáticas y generación de informes médicos en PDF |
 | [**`easycare-backend`**](https://github.com/easyCareOrg/easycare-backend) | API REST, motor transaccional de sincronización incremental (`pull/push`), auth JWT y pipelines de IA en streaming (SSE). | `Java 21` · `Spring Boot 4` · `Spring Security` · `PostgreSQL 17` · `Docker` | Control estricto por círculo (RBAC), Groq AI, Cloudinary firmado y FCM |
-| [**`easycare-web`**](https://github.com/easyCareOrg/easycare-web) | Landing editorial del proyecto y explorador interactivo del **Design System** en `/design-system`. | `Next.js 16` · `React 19` · `Tailwind CSS v4.3` · `TypeScript` | Desarrollada íntegramente por [@JBDev23](https://github.com/JBDev23) |
+| [**`easycare-web`**](https://github.com/easyCareOrg/easycare-web) | [Landing editorial](https://easycare-web.vercel.app/) del proyecto y explorador interactivo del **Design System** en [`/design-system`](https://easycare-web.vercel.app/design-system). | `Next.js 16` · `React 19` · `Tailwind CSS v4.3` · `TypeScript` | Desarrollada íntegramente por [@JBDev23](https://github.com/JBDev23) |
 
 ---
 
